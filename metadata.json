@@ -1,0 +1,6 @@
+{
+  "name": "Swarna Notebook Wholesaler",
+  "description": "A premium, modern B2B notebook wholesaler platform for schools, stationery retailers, distributors, and corporate buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
